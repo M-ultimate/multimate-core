@@ -1,0 +1,5 @@
+multimate-core is distributed under two licences (full texts in LICENSES/):
+
+  server/                         AGPL-3.0-or-later
+  crates/multimate-pki,
+  crates/multimate-audit          Apache-2.0 (also used by multimate-agent)
